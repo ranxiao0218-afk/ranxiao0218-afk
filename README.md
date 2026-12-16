@@ -20,4 +20,4 @@
 
 ---
 
-[Python 练习与笔记](https://github.com/ranxiao0218-afk/python-for-llm-learning) · [全部仓库](https://github.com/ranxiao0218-afk?tab=repositories)
+[全部仓库](https://github.com/ranxiao0218-afk?tab=repositories)
